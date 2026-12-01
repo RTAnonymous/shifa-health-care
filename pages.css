@@ -1,0 +1,44 @@
+/* Styles for sub pages (doctors.html, policies.html). Builds on styles.css. */
+.page-hero{padding:56px 0 40px;background:linear-gradient(125deg,#f2fcfa,#f6fcfb 50%,#eff9f6);text-align:center}
+.page-hero h1{font-size:clamp(2rem,3.4vw,3rem);font-weight:800;letter-spacing:-.05em;color:#143738;margin-top:14px}
+.page-hero .eyebrow{justify-content:center}
+.page-hero p.lead{max-width:640px;margin:16px auto 0;font-size:.92rem;line-height:1.8}
+
+.doctor-card{display:grid;grid-template-columns:300px 1fr;gap:40px;background:#fff;border:1px solid #edf4f0;border-radius:28px;padding:28px;box-shadow:var(--shadow);max-width:1060px;margin:0 auto}
+.doctor-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:#eef6f3}
+.doctor-photo .button{width:100%;margin-top:16px}
+.doctor-info h2{font-size:1.9rem;font-weight:800;color:#15383b}
+.doctor-role{font-weight:700;color:var(--teal);margin-top:6px;font-size:.92rem}
+.doctor-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.doctor-info blockquote{margin:22px 0 0;padding:16px 20px;border-left:4px solid var(--mint);background:#f3faf7;border-radius:0 14px 14px 0;font-size:.86rem;line-height:1.8;color:#3f5a5b}
+.doctor-info h3{font-size:1.05rem;margin:28px 0 12px;color:var(--teal)}
+.doctor-info p{font-size:.86rem;line-height:1.85;margin-bottom:12px}
+.scope-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.scope-grid div{background:#f7fcfa;border:1px solid #e6f2ed;border-radius:14px;padding:14px 16px}
+.scope-grid strong{display:block;font-size:.84rem;color:#15383b}
+.scope-grid span{display:block;font-size:.76rem;color:var(--muted);line-height:1.65;margin-top:5px}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding:0 0 18px 26px;border-left:2px solid #dcefe8;margin-left:6px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:before{content:'';position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bright)}
+.timeline strong{display:block;font-size:.88rem;color:#15383b}
+.timeline em{display:block;font-style:normal;font-size:.74rem;color:var(--teal);font-weight:700;margin:2px 0 5px}
+.timeline span{font-size:.8rem;color:var(--muted);line-height:1.7}
+
+.policy-wrap{max-width:860px;margin:0 auto}
+.policy-nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.policy-nav a{padding:9px 16px;border-radius:99px;background:#fff;border:1px solid #e2efec;font-size:.78rem;font-weight:700;color:var(--teal)}
+.policy-nav a:hover{background:#edf8f2}
+.policy-block{background:#fff;border:1px solid #edf4f0;border-radius:22px;padding:28px 30px;box-shadow:var(--shadow);margin-bottom:22px;scroll-margin-top:120px}
+.policy-block h2{font-size:1.35rem;color:#15383b;margin-bottom:14px}
+.policy-block p,.policy-block li{font-size:.86rem;line-height:1.85;color:var(--muted)}
+.policy-block ul{padding-left:20px;margin:8px 0 12px}
+.policy-block li{margin-bottom:6px}
+.policy-updated{text-align:center;font-size:.74rem;margin-top:10px}
+
+@media(max-width:800px){
+  .doctor-card{grid-template-columns:1fr;gap:24px;padding:20px}
+  .doctor-photo{max-width:320px;margin:0 auto;width:100%}
+  .scope-grid{grid-template-columns:1fr}
+  .policy-block{padding:22px 20px}
+}
