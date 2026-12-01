@@ -57,3 +57,26 @@
 .review-empty p{font-size:.88rem;line-height:1.8}
 @media(max-width:1000px){.review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.review-grid{grid-template-columns:1fr}}
+.review-form-wrap{margin-top:64px}
+.review-form{max-width:820px;margin:0 auto}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.star-input{border:0;padding:0;margin:0 0 18px}
+.star-input legend{font-size:.82rem;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.star-options{display:inline-flex;flex-direction:row-reverse;gap:4px}
+.star-options input{position:absolute;opacity:0;width:1px;height:1px}
+.star-options label{font-size:2.1rem;line-height:1;color:#d6e2de;cursor:pointer;transition:color .15s,transform .15s}
+.star-options label:hover,.star-options label:hover~label,.star-options input:checked~label{color:#e8a33d}
+.star-options label:hover{transform:scale(1.1)}
+.star-options input:focus-visible+label{outline:3px solid #176274;outline-offset:3px;border-radius:4px}
+.consent-check{display:flex;gap:10px;align-items:flex-start;font-size:.8rem;color:var(--muted);margin:18px 0 4px;line-height:1.6}
+.consent-check input{margin-top:4px;accent-color:var(--teal)}
+.review-status{margin-top:14px;padding:12px 16px;border-radius:12px;font-size:.84rem}
+.review-status.is-ok{background:#e8f6ef;color:#1b6b5e}
+.review-status.is-error{background:#fdecec;color:#a12c3b}
+.doctor-search{display:flex;align-items:center;gap:10px;max-width:640px;margin:0 auto;background:#fff;border:1px solid #d8e9ed;border-radius:99px;padding:6px 8px 6px 20px;box-shadow:var(--shadow)}
+.doctor-search:focus-within{border-color:var(--bright);box-shadow:0 0 0 4px #1a9d9622}
+.doctor-search>svg{color:var(--teal);flex-shrink:0}
+.doctor-search input{flex:1;border:0;outline:0;background:transparent;font:inherit;font-size:.92rem;padding:12px 6px;min-width:0;color:var(--ink)}
+.doctor-search-count{text-align:center;font-size:.76rem;margin:12px 0 24px}
+.doctor-list{display:grid;gap:28px}

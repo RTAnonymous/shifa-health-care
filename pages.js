@@ -16,3 +16,26 @@
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+// Doctor search (doctors.html)
+(() => {
+  const input = document.querySelector('[data-doctor-search]');
+  if (!input) return;
+  const cards = [...document.querySelectorAll('[data-doctor]')];
+  const empty = document.querySelector('[data-doctor-empty]');
+  const count = document.querySelector('[data-doctor-count]');
+  const norm = t => t.toLowerCase().replace(/\bdr\.?\s*/g, '').replace(/\s+/g, ' ').trim();
+  const update = () => {
+    const words = norm(input.value).split(' ').filter(Boolean);
+    let shown = 0;
+    cards.forEach(card => {
+      const hay = norm((card.dataset.search || '') + ' ' + card.textContent);
+      const match = words.every(w => hay.includes(w));
+      card.hidden = !match; if (match) shown++;
+    });
+    empty.hidden = shown > 0;
+    count.textContent = words.length ? `${shown} doctor${shown === 1 ? '' : 's'} found` : `${cards.length} doctor${cards.length === 1 ? '' : 's'}`;
+  };
+  input.addEventListener('input', update);
+  update();
+})();

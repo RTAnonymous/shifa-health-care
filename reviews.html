@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="pages.css">
   <script src="pages.js" defer></script>
+  <script src="business.js" defer></script>
   <script src="reviews.js" defer></script>
 </head>
 <body>
@@ -50,9 +51,30 @@
         </div>
         <noscript><p class="review-empty">Please enable JavaScript to see customer reviews.</p></noscript>
 
-        <div class="help-banner">
-          <div><span class="tag">Share your experience</span><h3>Have you used our services?</h3><p>Tell us how your care went. With your permission, we will publish your review here (first name and area only).</p></div>
-          <a class="button button-white" href="https://wa.me/923373228088?text=Hello%20Shifa%20Health%20Care%2C%20I%20would%20like%20to%20share%20a%20review%20of%20your%20service.%0A%0AName%20(as%20it%20should%20appear)%3A%20%0AArea%3A%20%0AService%20used%3A%20%0ARating%20(1-5)%3A%20%0AMy%20review%3A%20%0A%0AI%20give%20permission%20to%20publish%20this%20review%20on%20your%20website%3A%20Yes" target="_blank" rel="noopener noreferrer">Write a review on WhatsApp <span aria-hidden="true">↗</span></a>
+        <div class="review-form-wrap" id="write-review">
+          <div class="section-heading" style="margin-bottom:24px"><p class="eyebrow">Share your experience</p><h2>Write a Review</h2><p>Your review is checked by our team before it appears on this page. Please don't include private medical details.</p></div>
+          <form id="review-form" class="appointment-form review-form" novalidate>
+            <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <fieldset class="star-input">
+              <legend>Your rating <span class="required-mark" aria-hidden="true">*</span></legend>
+              <div class="star-options">
+                <input type="radio" id="r5" name="rating" value="5" required><label for="r5" title="5 stars">★<span class="sr-only">5 stars</span></label>
+                <input type="radio" id="r4" name="rating" value="4"><label for="r4" title="4 stars">★<span class="sr-only">4 stars</span></label>
+                <input type="radio" id="r3" name="rating" value="3"><label for="r3" title="3 stars">★<span class="sr-only">3 stars</span></label>
+                <input type="radio" id="r2" name="rating" value="2"><label for="r2" title="2 stars">★<span class="sr-only">2 stars</span></label>
+                <input type="radio" id="r1" name="rating" value="1"><label for="r1" title="1 star">★<span class="sr-only">1 star</span></label>
+              </div>
+            </fieldset>
+            <div class="form-grid">
+              <div class="form-field"><label for="review-name">Your name (as it should appear) <span class="required-mark" aria-hidden="true">*</span></label><input id="review-name" name="name" type="text" maxlength="60" placeholder="e.g. Ayesha K." required></div>
+              <div class="form-field"><label for="review-area">Area</label><input id="review-area" name="area" type="text" maxlength="60" placeholder="e.g. Gulshan-e-Iqbal"></div>
+              <div class="form-field form-field-wide"><label for="review-service">Service used</label><select id="review-service" name="service"><option value="">Select service (optional)</option></select></div>
+              <div class="form-field form-field-wide"><label for="review-text">Your review <span class="required-mark" aria-hidden="true">*</span></label><textarea id="review-text" name="text" rows="5" minlength="10" maxlength="1000" placeholder="How was your experience with our staff and service?" required></textarea></div>
+            </div>
+            <label class="consent-check"><input type="checkbox" name="consent" value="yes" required> I agree that Shifa Health Care may publish my review, name and area on this website.</label>
+            <button class="button button-primary appointment-submit" type="submit">Submit Review</button>
+            <p id="review-status" class="review-status" role="status" hidden></p>
+          </form>
         </div>
       </div>
     </section>
