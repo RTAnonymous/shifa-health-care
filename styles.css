@@ -23,3 +23,9 @@
 @media(max-width:560px){.appointment-form{padding:23px 19px;border-radius:24px}.form-grid{grid-template-columns:1fr;gap:18px}.form-field label{font-size:.88rem}.form-field input,.form-field select,.form-field textarea{font-size:16px;padding:13px 14px;border-radius:14px;min-height:53px}.form-field-wide{grid-column:auto}.form-field textarea{min-height:130px}.appointment-submit{font-size:.8rem;padding-inline:14px}.form-guidance{font-size:.67rem}}
 
 .powered-by{color:#60a5fa;font-weight:600;text-decoration:underline;text-underline-offset:3px}.powered-by:hover{color:#93c5fd}
+
+/* New logo (Dec 2026) */
+.brand,.brand img{width:210px}.brand img{height:77px;object-fit:contain;mix-blend-mode:normal}
+.brand-image{background:#faf6f0}.brand-image img{aspect-ratio:1.83;object-fit:contain;padding:12px}
+@media(max-width:1100px){.brand,.brand img{width:170px}.brand img{height:62px}}
+@media(max-width:800px){.brand,.brand img{width:150px}.brand img{height:55px}}

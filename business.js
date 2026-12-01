@@ -2,8 +2,8 @@
 window.SHIFA_BUSINESS = {
   "name": "SHIFA HEALTH CARE",
   "tagline": "ONLINE SERVICES",
-  "whatsapp": "923352053652",
-  "phoneDisplay": "0335 2053652",
+  "whatsapp": "923373228088",
+  "phoneDisplay": "0337 3228088",
   "serviceArea": "Karachi",
   "hours": "24/7 care requests",
   "services": [
